@@ -3,7 +3,7 @@ musician mindset
 🎵 Musician Flat
 Une application Rails pour apprendre à hacker… la musique.
 - demande à l'assistant Google
-- 
+- tu fais le projet/le sport ensemble
 - épelle Beethoven
 - épelle Wolfgang Amadeus Mozart
 - quand est ne Johann seBastian Bach
