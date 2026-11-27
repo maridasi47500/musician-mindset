@@ -3,6 +3,10 @@ musician mindset
 🎵 Musician Flat
 Une application Rails pour apprendre à hacker… la musique.
 - demande à l'assistant Google
+- avoir un instrument de musique chez tpi
+avoir un instrument elextrique
+- faire levprojet ensemble
+- habiter au meme endroit
 - tu fais le projet/le sport ensemble
 - épelle Beethoven
 - épelle Wolfgang Amadeus Mozart
